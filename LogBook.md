@@ -35,3 +35,10 @@ Regarding the design pattern, I think I'll use Material Design, although in this
 ## <sub><sup>[59.3h left]</sup></sub> Let's get started!
 
 As I said, the best for this service is to use a simple, but effective architecture, which can even work later in a Serverless way. I will start by building all the initial back-end, at least the base. Then I think I will have more clarity on what routes I need to create and I can move forward. I'm going to use Node, it connects very well with React or Vue, so... NodeJs it is!
+
+## <sub><sup>[56h left]</sup></sub> Project created, now... planing
+
+I already have a clearer idea of what I want to do. However, I first had to organize the activities I need to do - at least the ones I have in sight. I made this little Gantt chart to have clear timelines. I must admit that everything points to the fact that time is not in my favor right now.
+
+![Activities planning](https://i.imgur.com/hIeVVmu.png  "Pic a Gantt diagram with my activities")  
+<sub><sup>Uploaded with Imgur</sup></sub>
