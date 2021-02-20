@@ -42,3 +42,16 @@ I already have a clearer idea of what I want to do. However, I first had to orga
 
 ![Activities planning](https://i.imgur.com/hIeVVmu.png  "Pic a Gantt diagram with my activities")  
 <sub><sup>Uploaded with Imgur</sup></sub>
+
+
+## <sub><sup>[53h left]</sup></sub> Let me sketch my ideas on paper 🥺
+
+I had to take this one-hour break to really understand the user and what I can offer him. I made a diagram trying to empathize with the user and find the questions I want to solve.
+
+![Sketch from user empathy mapping](https://i.imgur.com/8snEIIP.jpg  "Pic of user questions")  
+<sub><sup>Uploaded with Imgur</sup></sub>
+
+This image allowed me to find the purpose of Torre Control: to accompany the Torre user towards his professional growth. That is to say: 
+- what skills should he/she obtain? 
+- what strengths should he/she improve? 
+- what skills do companies need that he/she can gain?  
