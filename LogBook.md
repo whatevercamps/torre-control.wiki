@@ -55,3 +55,41 @@ This image allowed me to find the purpose of Torre Control: to accompany the Tor
 - what skills should he/she obtain? 
 - what strengths should he/she improve? 
 - what skills do companies need that he/she can gain?  
+
+
+
+
+## <sub><sup>[38h left]</sup></sub> Arch design!
+
+I think I finally have a clear idea of the architecture I want to use, I don't know if I will be able to finish it due to time constraints, but this is my proposal.
+
+![Sketch for Architecture](https://i.imgur.com/jWrmpOX.jpg  "Pic of architecture")  
+<sub><sup>Uploaded with Imgur</sup></sub>
+
+## <sub><sup>[35h left]</sup></sub> Sketch of Data...
+I still don't fully understand the structure of the information obtained by the Torre API, however I made a small draft of the data aggregation to understand it better.
+
+![Sketch for data](https://i.imgur.com/9zS9mnm.jpg  "Pic of data diagram sketch")  
+<sub><sup>Uploaded with Imgur</sup></sub>
+## <sub><sup>[30h left]</sup></sub> MVC Patter!
+I have already started to build my Back End service. I decided to use Node Js **MVC** pattern, because if I stay long enough I want to migrate the modules to a microservices architecture.
+
+## <sub><sup>[25h left]</sup></sub> A little pause 🤯
+Alaska came to replace me while I am taking a break. I hope that while I'm gone she will find a solution to the bug.  
+![My dog](https://i.imgur.com/1sh39qE.jpg  "Pic of my dog")  
+<sub><sup>Uploaded with Imgur</sup></sub>
+
+## <sub><sup>[15h left]</sup></sub> Lets get started with interface 
+Well, actually I'm lying a little bit... I had already started. Here's what I'm wearing. 
+
+![Interface](https://i.imgur.com/yH6vuIl.png  "Pic of interface")  
+<sub><sup>Uploaded with Imgur</sup></sub>
+
+PS: Ignore my girlfriend on the screen. We were giving each other support (it's remote work, isn't it?).
+
+Soon I'll need some sleep 🥱
+
+
+
+## <sub><sup>[1h left]</sup></sub> This is the end... 
+Okey, sorry for not updating, but I overslept and had to run at the end. This is the final result, there is one hour left and I'm afraid to make more changes and damage something at the last moment.
