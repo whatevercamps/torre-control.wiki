@@ -96,6 +96,7 @@ Okey, sorry for not updating, but I overslept and had to run at the end. This is
 
 ## <sub><sup>[1 day after]</sup></sub> This is **not** the end... 
 Last night, after submitting the form, I found many new emotions in me. On the one hand, I found hundreds and hundreds of things I could have improved: a navbar was missing, this color contrasts poorly, many things like that. I wanted to cry. But today, seeing the result, I felt happy, although I know that there is still a long way to go to leave things at their best. I was happy because I found a new project to do, Torre Control ❤️🛫
+
 ![Some pics of work](https://i.imgur.com/82VzEWW.jpg  "Some pics of work")  
 <sub><sup>Uploaded with Imgur</sup></sub>
 
